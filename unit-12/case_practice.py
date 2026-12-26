@@ -14,3 +14,7 @@ print(name.lower())
 #Change Career case
 print(career.upper())
 print(career.lower())
+
+#Use title operator
+print(name.title())
+print(career.title())
